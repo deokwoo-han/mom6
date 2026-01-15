@@ -1,0 +1,24 @@
+[theme]
+# 메인 포인트 컬러 (따뜻한 오렌지색 - LAMP 불빛 느낌)
+primaryColor = "#E67E22"
+
+# 배경색 (연한 아이보리색 - 편안한 느낌)
+backgroundColor = "#FFFBF5"
+
+# 사이드바 및 보조 배경색 (흰색)
+secondaryBackgroundColor = "#FFFFFF"
+
+# 텍스트 색상 (짙은 회색 - 가독성)
+textColor = "#2C3E50"
+
+# 폰트 설정
+font = "sans serif"
+
+[server]
+# 파일 감시 기능 (개발 시 유용)
+fileWatcherType = "none"
+headless = true
+
+[runner]
+# 매직 커맨드 비활성화 (깔끔한 출력을 위해)
+magicEnabled = false
